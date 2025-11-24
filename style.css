@@ -1,0 +1,1249 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+.header {
+  background-color: rgb(205, 202, 202);
+  max-width: 1600px;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 25px 60px;
+  position: sticky;
+}
+
+.logo {
+  font-weight: 700;
+  font-size: 24px;
+  color: #222;
+  letter-spacing: 1px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.header a {
+  text-decoration: none;
+  color: #444;
+  margin: 0 18px;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+.header a:hover {
+  color: #111;
+  font-weight: 500;
+}
+
+.menu-item img {
+  width: 20px;
+  height: 20px;
+  cursor: pointer;
+  margin-left: 20px;
+}
+
+
+
+
+
+
+section {
+  max-width: 1600px;
+  margin: auto;
+}
+
+.hero {
+  max-width: 1600px;
+  margin: auto;
+  height: 800px;
+  background-image: url('./img/11.png');
+  background-repeat: no-repeat;
+  background-size: cover;
+  display: flex;
+}
+
+.text-side {
+  width: 50%;
+  padding: 100px 80px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.text-side .category {
+  letter-spacing: 3px;
+  color: #888;
+  margin-bottom: 15px;
+  font-size: 14px;
+  text-transform: uppercase;
+}
+
+.text-side h1 {
+  font-size: 56px;
+  line-height: 1.2;
+  margin-bottom: 25px;
+  color: #111;
+}
+
+.text-side .price {
+  font-size: 20px;
+  margin-bottom: 30px;
+  color: #101010;
+  position: absolute;
+  position: relative;
+  right: 95px;
+}
+
+.text-side .price span {
+  color: #5c5b5b;
+  font-size: 14px;
+  margin-left: 8px;
+}
+
+.text-side button {
+  background-color: #222;
+  color: #fff;
+  border: none;
+  width: 200px;
+  padding: 14px;
+  font-size: 15px;
+  border-radius: 4px;
+  transition: background-color 0.3s ease, transform 0.2s;
+}
+
+.text-side button:hover {
+  background-color: #444;
+  transform: translateY(-2px);
+}
+
+
+
+
+/* карзина */
+.cart-popup {
+  position: fixed;
+  top: 100px;
+  right: 50px;
+  background-color: white;
+  padding: 20px;
+  border-radius: 8px;
+  display: none;
+  width: 300px;
+}
+
+.cart-popup h3 {
+  margin-bottom: 10px;
+}
+
+.cart-popup button {
+  background-color: #222;
+  color: white;
+  padding: 8px 12px;
+  border: none;
+  margin-top: 10px;
+  border-radius: 4px;
+}
+
+.cart-popup button:hover {
+  background-color: #444;
+}
+
+
+
+
+
+
+
+
+/* экинчи блоктун стили */
+.photo-container {
+  position: relative;
+  max-width: 1300px;
+  margin: 100px auto;
+  overflow: hidden;
+}
+
+.arrow {
+  position: absolute;
+  top: 50%;
+  border: none;
+  font-size: 30px;
+  padding: 10px 15px;
+}
+
+.arrow.left {
+  left: -10px;
+}
+
+.arrow.right {
+  right: -10px;
+}
+
+.photo {
+  display: flex;
+  height: 300px;
+  gap: 30px;
+  align-items: center;
+  justify-content: center;
+  margin-top: 100px;
+}
+
+.card {
+  background: #e3e1e1;
+  width: 280px;
+  height: 380px;
+  padding: 20px;
+  text-align: center;
+  transition: 0.3s ease;
+  position: relative;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+}
+
+.card h3 {
+  color: #333;
+  font-size: 20px;
+  font-weight: 500;
+  margin-bottom: 15px;
+}
+
+.card button {
+  border: 1px solid #333;
+  background: transparent;
+  padding: 8px 15px;
+  cursor: pointer;
+  font-size: 14px;
+  margin-bottom: 15px;
+  transition: 0.3s;
+}
+
+.card button:hover {
+  background-color: #333;
+  color: #fff;
+}
+
+.card img {
+  width: 80%;
+  height: auto;
+  margin-top: 15px;
+}
+
+
+
+
+
+
+
+
+
+.block1 {
+  max-width: 1300px;
+  margin: 80px auto;
+  padding: 0 20px;
+}
+
+/* Үстүндөгү кичине текст жана сызык */
+.team {
+  color: #e18686;
+  font-size: 10px;
+  letter-spacing: 2px;
+  display: inline-block;
+  margin-bottom: 20px;
+}
+
+.team::after {
+  content: "";
+  display: block;
+  width: 100%;
+  height: 2px;
+  background-color: #e18686;
+  margin-top: 5px;
+}
+
+/* H1 жана кнопкалар бир сапта */
+.title-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  /* мобилдик үчүн */
+  gap: 20px;
+}
+
+.title-nav h1 {
+  font-size: 32px;
+  font-weight: 700;
+  color: #222;
+  margin: 0;
+  white-space: nowrap;
+}
+
+.nav {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.nav button {
+  background: none;
+  border: 1px solid #ccc;
+  color: #333;
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.nav button:hover {
+  background-color: #0b2149;
+  color: white;
+}
+
+
+
+
+
+/* бекенддеги 8 сурот */
+.products {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px;
+  padding: 50px;
+  justify-items: center;
+}
+
+.products>div {
+  border-radius: 10px;
+  text-align: center;
+  position: relative;
+  transition: 0.3s;
+  width: 100%;
+  max-width: 230px;
+  /* 👈 карточка кичирейди */
+  background: #fff;
+}
+
+.products>div:hover {
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+  transform: translateY(-5px);
+}
+
+.products img {
+  width: 80%;
+  /* 👈 сүрөт кичине */
+  height: 160px;
+  /* 👈 сүрөт бийиктиги азайды */
+  object-fit: contain;
+  margin: 0 auto;
+  display: block;
+  padding-top: 10px;
+  transition: transform 0.3s ease;
+}
+
+.products>div:hover img {
+  transform: scale(1.05);
+}
+
+/* Кара фон иконкалар үчүн */
+.overlay {
+  position: relative;
+  background: #111;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  padding: 8px 0;
+  margin-top: 8px;
+  border-radius: 0 0 8px 8px;
+  width: 80%;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.overlay span {
+  cursor: pointer;
+  font-size: 13px;
+  /* 👈 иконкалар кичирейди */
+  transition: transform 0.3s;
+}
+
+.overlay span:hover {
+  transform: scale(1.2);
+}
+
+.products h3 {
+  margin-top: 10px;
+  font-size: 15px;
+  color: #333;
+  font-weight: 500;
+}
+
+.old-price {
+  text-decoration: line-through;
+  color: gray;
+  font-size: 0.9rem;
+  margin-right: 5px;
+}
+
+.price {
+  color: #0b2149;
+  padding-left: 96px;
+}
+
+.stars {
+  color: gold;
+  font-size: 0.8rem;
+  margin-top: 3px;
+}
+
+
+
+
+
+
+/* ==== Testimonials Section ==== */
+.testimonials {
+  max-width: 1600px;
+  margin: auto;
+  height: 750px;
+  background-image: url('./img/fon.png');
+  background-repeat: no-repeat;
+  background-size: cover;
+  text-align: center;
+  padding: 100px 0;
+
+}
+
+.testimonials .subtitle {
+  color: #797777;
+  letter-spacing: 2px;
+  font-size: 13px;
+  margin-bottom: 10px;
+}
+
+.testimonials h2 {
+  font-size: 35px;
+  color: #f7f6f6;
+  margin-bottom: 60px;
+  position: relative;
+}
+
+.testimonial-container {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+  max-width: 1200px;
+  padding-top: 150px;
+  margin: auto;
+}
+
+.testimonial-card {
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  width: 260px;
+  padding: 30px 20px 40px;
+  position: relative;
+  transition: transform 0.6s ease, box-shadow 0.6s ease;
+}
+
+.testimonial-card:hover {
+  transform: translateY(-50px);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.1);
+}
+
+.testimonial-card img {
+  width: 86px;
+  height: 86px;
+  background: #a4a3a3;
+  border-radius: 50%;
+  object-fit: cover;
+  position: absolute;
+  top: -40px;
+  transform: translateX(-50%);
+}
+
+.testimonial-card h3 {
+  margin-top: 50px;
+  font-size: 18px;
+  font-weight: 600;
+  color: #333;
+}
+
+.testimonial-card .position {
+  font-size: 13px;
+  color: #777;
+  margin: 5px 0 8px;
+}
+
+.testimonial-card .rating {
+  color: #f6c10f;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.testimonial-card .text {
+  font-size: 13px;
+  color: #555;
+  line-height: 1.6;
+  margin-top: 5px;
+}
+
+
+
+
+
+
+
+/* ====== GENERAL SECTION STYLE ====== */
+.special-products {
+  max-width: 1300px;
+  margin: 100px auto;
+  padding: 0 20px;
+  font-family: "Poppins", sans-serif;
+}
+
+/* ====== SECTION HEADER ====== */
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: 50px;
+}
+
+/* Сол жактагы текст блогу */
+.section-text {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+/* POPULAR PRODUCT */
+.section-subtitle {
+  color: #bca77c;
+  font-size: 12px;
+  letter-spacing: 1px;
+  font-weight: 500;
+  margin-bottom: 6px;
+  position: relative;
+}
+
+.section-subtitle::before {
+  content: "";
+  display: inline-block;
+  width: 25px;
+  height: 1px;
+  background-color: #bca77c;
+  margin-right: 8px;
+}
+
+/* Top Special Product */
+.section-title {
+  font-size: 36px;
+  font-weight: 700;
+  color: #222;
+  line-height: 1.3;
+  text-align: left;
+  margin: 0;
+}
+
+/* SEE MORE BUTTON */
+.see-more {
+  border: 1px solid #000;
+  font-size: 13px;
+  padding: 10px 20px;
+  letter-spacing: 0.5px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.see-more:hover {
+  background: #000;
+  color: #fff;
+}
+
+/* ====== PRODUCT GRID ====== */
+.product-list {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px;
+  justify-items: center;
+}
+
+/* ====== PRODUCT CARD ====== */
+.product-card {
+  background: #fff;
+  text-align: center;
+  transition: 0.3s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+}
+
+/* ====== PRODUCT IMAGE & ICONS ====== */
+.product-img {
+  width: 250px;
+  position: relative;
+  background: #f5f3f3;
+  padding: 40px 20px 20px;
+}
+
+.product-img img {
+  width: 100%;
+  height: 230px;
+  object-fit: contain;
+}
+
+.product-icons {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 25px;
+  background: #000;
+  color: white;
+  padding: 8px 0;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+}
+
+.product-icons span {
+  cursor: pointer;
+  transition: transform 0.3s;
+  font-size: 14px;
+}
+
+.product-icons span:hover {
+  transform: scale(1.2);
+}
+
+/* ====== PRODUCT TEXT ====== */
+.product-name {
+  font-size: 16px;
+  font-weight: 600;
+  color: #333;
+  margin-top: 15px;
+}
+
+/* ====== PRICE & RATING ====== */
+.price-rating {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 8px;
+  padding: 0 10px;
+}
+
+.price {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.old-price {
+  color: #888;
+  font-size: 14px;
+}
+
+.new-price {
+  color: #111;
+  font-weight: 600;
+  font-size: 15px;
+}
+
+.rating {
+  color: gold;
+  font-size: 0.8rem;
+  margin-top: 3px;  
+}
+
+
+
+
+
+
+
+.info-bar {
+  background-color: #111;
+  height: 180px;
+  color: #fff;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 30px 0;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.info-item {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  border-right: 1px solid #333;
+  padding-right: 30px;
+}
+
+.info-item:last-child {
+  border-right: none;
+}
+
+.info-item img {
+  width: 45px;
+  height: 45px;
+}
+
+.info-item h4 {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.info-item p {
+  font-size: 15px;
+  color: #ccc;
+  margin: 0;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+/* ==== ARTICLES SECTION ==== */
+.articles {
+  max-width: 1300px;
+  margin: 100px auto;
+  text-align: center;
+  padding: 0 20px;
+}
+
+.articles .section-subtitle {
+  color: #bca77c;
+  font-size: 12px;
+  letter-spacing: 2px;
+  margin-bottom: 10px;
+}
+
+.articles-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.articles h2 {
+  font-size: 32px;
+  color: #222;
+  margin-bottom: 50px;
+}
+
+.articles-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.article-card {
+  background: #fff;
+  text-align: left;
+  width: 370px;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.article-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.1);
+}
+
+.article-card img {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+}
+
+.article-date {
+  background: #fff;
+  position: absolute;
+  width: 60px;
+  height: 60px;
+  top: 355px;
+  left: 30px;
+  padding: 8px 12px;
+  text-align: center;
+  border-radius: 4px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.article-date p {
+  display: block;
+  font-size: 22px;
+  font-weight: 700;
+  color: #111;
+}
+
+.article-date span {
+  color: #0c0c0c;
+  font-size: 12px;
+}
+
+.article-info {
+  padding: 20px;
+  position: relative;
+}
+
+.article-meta {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  font-size: 13px;
+  color: #777;
+  margin-bottom: 12px;
+}
+
+.article-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: #222;
+  margin-bottom: 18px;
+}
+
+.article-card button {
+  border: 1px solid #000;
+  background: none;
+  color: #000;
+  padding: 8px 18px;
+  font-size: 13px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.article-card button:hover {
+  background: #000;
+  color: #fff;
+}
+
+.arrow.left1 {
+  position: absolute;
+  left: -50px;
+  top: 250px;
+}
+
+.arrow.right1 {
+  position: absolute;
+  right: -50px;
+  top: 250px;
+}
+
+
+
+
+
+
+
+
+
+
+
+/* JOIN SECTION */
+.join-section {
+  background: #d8d1c8;
+  text-align: center;
+  padding: 80px 20px;
+  border-top-left-radius: 100px;
+  border-top-right-radius: 100px;
+  margin-top: 100px;
+}
+
+.join-container {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.join-logo {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+
+.join-logo img {
+  width: 40px;
+  height: 40px;
+}
+
+.join-logo h2 {
+  font-size: 24px;
+  color: #4a4a4a;
+  font-weight: 600;
+}
+
+.join-section h3 {
+  font-size: 26px;
+  margin: 20px 0 10px;
+  color: #222;
+}
+
+.join-section p {
+  color: #555;
+  font-size: 14px;
+  margin-bottom: 30px;
+}
+
+.join-form {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.join-form input {
+  background-color: #d8d1c8;
+  padding: 10px 15px;
+  border: 1px solid #000;
+  border-radius: 4px;
+  width: 70%;
+  font-size: 14px;
+}
+
+.join-form button {
+  padding: 10px 20px;
+  border: 1px solid #000;
+  background: none;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.join-form button:hover {
+  background: #000;
+  color: #fff;
+}
+
+
+
+.footer {
+  background: #fff;
+  border-top: 1px solid #eee;
+  padding: 20px 50px;
+  display: flex;
+  justify-content: space-between; 
+  align-items: center;
+  color: #555;
+  font-size: 13px;
+  flex-wrap: wrap; 
+
+}
+
+.footer-socials a {
+  margin: 0 8px;
+  text-decoration: none;
+  font-size: 18px;
+  transition: 0.3s;
+}
+
+.footer p {
+  margin: 0;
+}
+
+.footer-socials {
+  display: flex;
+  gap: 15px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* === 🛒 Карзина билдирүүсү (notification) === */
+.cart-notification {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  background: #333;
+  color: #fff;
+  padding: 10px 16px;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+  font-size: 14px;
+  z-index: 9999;
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+.cart-notification.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+
+
+
+/* === 🛒 КАРЗИНА ПОПАП СТИЛИ === */
+#cartPopup {
+  position: fixed;
+  top: 80px;
+  right: 30px;
+  width: 400px;
+  max-height: 500px;
+  background: #f5f4f4;
+  border-radius: 16px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.15);
+  padding: 20px;
+  display: none;
+  transition: all 0.3s ease;
+}
+/* Тема */
+#cartPopup h3 {
+  font-size: 20px;
+  margin-bottom: 15px;
+  text-align: center;
+  color: #333;
+  font-weight: 600;
+}
+
+#cartPopup p {
+  color: #444;
+  font-size: 14px;
+}
+
+/* Товарлардын тизмеси */
+#cartPopup .cart-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 12px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #eee;
+}
+
+#cartPopup .cart-item img {
+  width: 55px;
+  height: 55px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+#cartPopup .cart-item button {
+  background: none;
+  border: none;
+  color: #e74c3c;
+  font-size: 18px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+/* Жалпы сумма */
+#cartPopup .total {
+  text-align: right;
+  font-weight: bold;
+  font-size: 16px;
+  margin-top: 15px;
+  color: #222;
+}
+
+/* Жабуу баскычы */
+#cartPopup button.close-btn {
+  display: block;
+  margin: 15px auto 0 auto;
+  background: #333;
+  color: white;
+  border: none;
+  padding: 8px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+
+
+
+
+
+
+
+
+
+html {
+  scroll-behavior: smooth;
+}
+
+
+
+
+
+
+
+
+.overlay span {
+  cursor: pointer;
+  transition: color 0.3s ease, transform 0.2s ease;
+}
+
+.overlay span.heart-active {
+  color: red;
+  transform: scale(1.2);
+}
+ 
+
+
+
+
+.product-icons span {
+  cursor: pointer;
+  transition: color 0.3s ease, transform 0.2s ease;
+}
+
+.product-icons span.heart-active1 {
+  color: red;
+}
+
+
+
+
+.menu-item {
+  position: relative;
+  cursor: pointer;
+  font-size: 20px;
+}
+
+.cart-count {
+  position: absolute;
+  top: -9px;
+  right: -15px;
+  background: red;
+  color: white;
+  font-size: 10px;
+  /* font-weight: bold; */
+  padding: 2px 6px;
+  border-radius: 50%;
+  display: none;
+}
+
+
+
+
+
+
+/* ===== МОДАЛ ТЕРЕЗЕ СТИЛИ ===== */
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 1000;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.6);
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.modal-content {
+  background: #fff;
+  border-radius: 14px;
+  padding: 25px;
+  max-width: 1200px;
+  width: 95%;
+  max-height: 90vh;
+  overflow-y: auto;
+  position: relative;
+  box-shadow: 0 0 25px rgba(0, 0, 0, 0.3);
+  animation: fadeIn 0.3s ease;
+}
+
+/* жабуу белгиси (x) */
+.close-modal {
+  position: absolute;
+  top: 12px;
+  right: 18px;
+  font-size: 26px;
+  font-weight: bold;
+  cursor: pointer;
+  color: #444;
+  transition: 0.2s;
+}
+.close-modal:hover {
+  color: crimson;
+}
+
+/* модалдын ичиндеги продукттар сырткы .products стилин колдонот */
+.modal-products {
+  margin-top: 20px;
+}
+
+
+
+
+
+
+/* === МОДАЛ === */
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 1000;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.6);
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.modal-content {
+  background: #fff;
+  border-radius: 14px;
+  padding: 25px;
+  max-width: 1200px;
+  width: 95%;
+  max-height: 90vh;
+  overflow-y: auto;
+  position: relative;
+  box-shadow: 0 0 25px rgba(0, 0, 0, 0.3);
+}
+
+.close-modal {
+  position: absolute;
+  top: 12px;
+  right: 20px;
+  font-size: 28px;
+  font-weight: bold;
+  cursor: pointer;
+  color: #444;
+  transition: 0.2s;
+}
+.close-modal:hover {
+  color: crimson;
+}
